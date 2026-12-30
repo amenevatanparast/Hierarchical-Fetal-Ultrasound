@@ -365,7 +365,7 @@ Fetal Ultrasound Analysis."
 
 **Amene Vatanparast**
 
-Artificial Intelligence and Robotics
+amene.vatanparast@gmail.com
 
 GitHub: https://github.com/amenevatanparast
 
